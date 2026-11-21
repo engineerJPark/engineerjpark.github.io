@@ -139,6 +139,9 @@ lab_service:
     period: "Aug 2023 – May 2026"
 
 awards:
+  - title: "IPIU 2025 (Workshop on Image Processing and Image Understanding)"
+    detail: "Outstanding Paper Presentation Award"
+    year: "2025"
   - title: "Lee Myungbak & Kim Yoonok Foundation"
     detail: "Scholarship"
     year: "2022 – 2023"
