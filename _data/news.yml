@@ -2,8 +2,8 @@
 # NOTE: months below were inferred from the old site's front matter — please check them.
 - date: "10/2026"
   text: "Recognized as a **Top Reviewer** at NeurIPS 2026 (Main Track)."
-- date: "09/2026"
-  text: "[Grounding Driving VLA via Inverse Kinematics](https://arxiv.org/abs/2605.21061) is accepted to **NeurIPS 2026**."
+# - date: "09/2026"
+#   text: "[Grounding Driving VLA via Inverse Kinematics](https://arxiv.org/abs/2605.21061) is accepted to **NeurIPS 2026**."
 - date: "08/2026"
   text: "[WaymoQA](https://arxiv.org/abs/2511.20022) is accepted to **EMNLP 2026 Findings**."
 - date: "05/2026"

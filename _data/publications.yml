@@ -15,17 +15,17 @@
 #   cv       : false to show on the homepage only (optional)
 # ---------------------------------------------------------------
 
-- title: "Grounding Driving VLA via Inverse Kinematics"
-  authors: ["Junsung Park", "Hyunjung Shim"]
-  venue: "NeurIPS"
-  venue_full: "Conference on Neural Information Processing Systems (NeurIPS)"
-  year: 2026
-  type: conference
-  tags: [Selected, Autonomous Driving, End-to-end Planning, Vision Language Action, World Model]
-  thumb: /images/paper_thumb/neurips2026.webp
-  links:
-    pdf: "https://arxiv.org/abs/2605.21061"
-    code: "https://github.com/engineerJPark/DriveIK"
+# - title: "Grounding Driving VLA via Inverse Kinematics"
+#   authors: ["Junsung Park", "Hyunjung Shim"]
+#   venue: "NeurIPS"
+#   venue_full: "Conference on Neural Information Processing Systems (NeurIPS)"
+#   year: 2026
+#   type: conference
+#   tags: [Selected, Autonomous Driving, End-to-end Planning, Vision Language Action, World Model]
+#   thumb: /images/paper_thumb/neurips2026.webp
+#   links:
+#     pdf: "https://arxiv.org/abs/2605.21061"
+#     code: "https://github.com/engineerJPark/DriveIK"
 
 - title: "WaymoQA: A Multi-View Visual Question Answering Dataset for Safety-Critical Reasoning in Autonomous Driving"
   authors: ["Seungjun Yu", "Seonho Lee", "Namho Kim", "Jaeyo Shin", "Junsung Park", "Wonjeong Ryu", "Raehyuk Jung", "Hyunjung Shim"]
